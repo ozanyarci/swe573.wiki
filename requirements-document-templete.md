@@ -17,7 +17,7 @@ Detection Of Unsuitable Environments For People With Disabilities
 ###1.Violations
 ###1.1	Pavement Problems
 
-1.1.1	Ramps on the pavements shall have not sharp slope and enough width. Sharp slops in the boun campuses should be reconstructed with standards in the document[1]
+1.1.1	Ramps on the pavements shall have not sharp slope and enough width. Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
 1.1.2	Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair.
 1.1.3	Obstacles on the pavements shall be placed alongside the road. 
 1.1.4	Level differences on the surfaces shall be removed
