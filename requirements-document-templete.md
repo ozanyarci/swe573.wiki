@@ -1,6 +1,6 @@
 Requirements Of
 Detection Of Unsuitable Environments For People With Disabilities
-Table of Content
+## Table of Content
 1.Violations
 1.1	Pavement Problems
 2.1	Architectural Problems
@@ -68,7 +68,6 @@ Table of Content
 
      10.References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
 
 
