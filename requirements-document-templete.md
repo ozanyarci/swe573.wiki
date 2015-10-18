@@ -1,6 +1,6 @@
 Requirements Of
 Detection Of Unsuitable Environments For People With Disabilities
-## Table of Content
+# Table of Content
      1. Basic Violations
      1.1.	Pavement Problems
      1.2.	Architectural Problems
@@ -21,18 +21,18 @@ Detection Of Unsuitable Environments For People With Disabilities
      4.	References
 
 
-###1.Basic Violations
+##1.Basic Violations
 User shall submit a new basic violation if following standards are violated. User shall submit other violations if the violation doesnt exist in the basic violations list. 
  
      1.1.	Pavement Problems
 
 User shall submit a new violation about pavement problems.  
 
-1.1.1.	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp).After the ramp is no longer exist there shall be 915mm width area on the pavement in minimum". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
-1.1.2.	User shall submit a new violation if following is violated: "Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair."  
-1.1.3.	User shall submit a new violation if following is violated : "Obstacles on the pavements shall be placed alongside the road."  
-1.1.4.	The level differences on the pavements shall be submitted as new violation  
-1.1.5.	Cars shall not park on the pavements.If this is violated, it shall be submitted as a new violation.   
+###1.1.1.	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp).After the ramp is no longer exist there shall be 915mm width area on the pavement in minimum". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
+###1.1.2.	User shall submit a new violation if following is violated: "Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair."  
+###1.1.3.	User shall submit a new violation if following is violated : "Obstacles on the pavements shall be placed alongside the road."  
+###1.1.4.	The level differences on the pavements shall be submitted as new violation  
+###1.1.5.	Cars shall not park on the pavements.If this is violated, it shall be submitted as a new violation.   
 
      1.2.	Architectural Problems
 
@@ -129,7 +129,7 @@ User shall submit a new violation about color problems.
 3.2. Application shall be implemented with java ee.  
 3.3. Application environment shall use apache tomcat 7.0  
 
-###4. References
+##4. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
 
 
