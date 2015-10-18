@@ -13,6 +13,8 @@ Detection Of Unsuitable Environments For People With Disabilities
 ####9.1	Color Problems
 ### 2.	References
 
+
+###1.Violations
 1.1	Pavement Problems
 
 1.1.1	Ramps on the pavements shall have not sharp slope and enough width. Sharp slops in the boun campuses should be reconstructed with standards in the document[1]
