@@ -104,7 +104,7 @@ User shall submit a new violation about color problems.
      2.2. Add A New Violation
 
 2.2.1 User shall add a new violation. After login page, user is directed to home page of the application. There is a button add a new violation. After this button is clicked there is a page which requires following information.(* are must, others are optional)  
-* Violation type*  
+* Violation degree(low, medium, high)*  
 * (If basic)Rule header*  
 * (If basic)Basic rule*  
 * (If Other)Short violation header*   
