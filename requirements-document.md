@@ -67,7 +67,7 @@ User shall submit a new violation about problems with decorations on the street.
 User shall submit a new violation about reachability problems of buildings.  
 
 1.6.1.	User shall submit a new violation if following is violated: "Colors and signs shall lead to entrance."  
-1.6.2.	User shall submit a new violation if following is violated: "Entrance of the build shall have ramps and stairways."  
+1.6.2.	User shall submit a new violation if following is violated: "Entrance of the building shall have ramps and stairways."  
 1.6.3.	User shall submit a new violation if following is violated: "Safety rails shall be on both sides."  
 
      1.7.	Problems Of Elements Inside The Building
