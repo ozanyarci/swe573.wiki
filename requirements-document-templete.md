@@ -1,7 +1,7 @@
 Requirements Of
 Detection Of Unsuitable Environments For People With Disabilities
 ## Table of Content
-     1. Violations
+     1. Basic Violations
      1.1	Pavement Problems
      1.2	Architectural Problems
      1.3	Problems With Car Parking
@@ -14,11 +14,12 @@ Detection Of Unsuitable Environments For People With Disabilities
      2.	References
 
 
-###1.Violations
+###1.Basic Violations
+User shall submit a new basic violation if following standards are violated. User shall submit other violations if the violation doesnt exist in the basic violations list.
      1.1	Pavement Problems
 
-1.1.1	Ramps on the pavements shall have not sharp slope and enough width. Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
-1.1.2	Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair.  
+1.1.1	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp) and 915mm width". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
+1.1.2	User shall submit a new violation if following is violated: "Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair."  
 1.1.3	Obstacles on the pavements shall be placed alongside the road.  
 1.1.4	Level differences on the surfaces shall be removed  
 1.1.5	Cars are parking on the pavements. It shall be avoided trafic regulations.  
@@ -70,7 +71,6 @@ Detection Of Unsuitable Environments For People With Disabilities
 
      2. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
 
 
