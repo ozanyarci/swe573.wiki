@@ -15,7 +15,7 @@ Detection Of Unsuitable Environments For People With Disabilities
 
 
 ###1.Basic Violations
-User shall submit a new basic violation if following standards are violated. User shall submit other violations if the violation doesnt exist in the basic violations list.
+User shall submit a new basic violation if following standards are violated. User shall submit other violations if the violation doesnt exist in the basic violations list.  
      1.1	Pavement Problems
 
 1.1.1	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp) and 915mm width". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
