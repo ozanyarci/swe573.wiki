@@ -108,8 +108,7 @@ User shall submit a new violation about color problems.
 * (If basic)Violated basic rule*  
 * (If Other)Short violation header*  
 * Geolocation*  
-* Violation image
-* Description  
+* Violation image * Description  
 
      2.3. Update A Violation
 
