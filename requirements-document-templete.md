@@ -2,30 +2,37 @@ Requirements Of
 Detection Of Unsuitable Environments For People With Disabilities
 ## Table of Content
      1. Basic Violations
-     1.1	Pavement Problems
-     1.2	Architectural Problems
-     1.3	Problems With Car Parking
-     1.4	Bus Station Problems
-     1.5	Problems With Decorations On The Street
-     1.6	Reachability Problems Of Buildings
-     1.7	Problems Of Elements Inside The Building
-     1.8	Lightning Problems
-     1.9	Color Problems
-     2.	References
+     1.1.	Pavement Problems
+     1.2.	Architectural Problems
+     1.3.	Problems With Car Parking
+     1.4.	Bus Station Problems
+     1.5.	Problems With Decorations On The Street
+     1.6.	Reachability Problems Of Buildings
+     1.7.	Problems Of Elements Inside The Building
+     1.8.	Lightning Problems
+     1.9.	Color Problems
+     2. User Requirements
+     2.1. Login And Register
+     2.2. Add A New Violation
+     2.3. Update A Violation
+     2.4. Delete A Violation
+     2.5. List Violations
+     3. System Requirements
+     4.	References
 
 
 ###1.Basic Violations
 User shall submit a new basic violation if following standards are violated. User shall submit other violations if the violation doesnt exist in the basic violations list. 
  
-     1.1	Pavement Problems
+     1.1.	Pavement Problems
 
 User shall submit a new violation about pavement problems.  
 
-1.1.1	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp) and 915mm width". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
-1.1.2	User shall submit a new violation if following is violated: "Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair."  
-1.1.3	User shall submit a new violation if following is violated : "Obstacles on the pavements shall be placed alongside the road."  
-1.1.4	The level differences on the pavements shall be submitted as new violation  
-1.1.5	Cars shall not park on the pavements.If this is violated, it shall be submitted as a new violation.   
+1.1.1.	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp) and 915mm width". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
+1.1.2.	User shall submit a new violation if following is violated: "Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair."  
+1.1.3.	User shall submit a new violation if following is violated : "Obstacles on the pavements shall be placed alongside the road."  
+1.1.4.	The level differences on the pavements shall be submitted as new violation  
+1.1.5.	Cars shall not park on the pavements.If this is violated, it shall be submitted as a new violation.   
 
      1.2.	Architectural Problems
 
@@ -33,14 +40,14 @@ User shall submit a new violation about architectural problems.
 
 1.2.1.	User shall submit a new violation if following is violated : "Gaps on the road(for water) shall be standard(13mm)."  
      
-     1.3	Problems With Car Parking
+     1.3.	Problems With Car Parking
 
 User shall submit a new violation about problems with car parking.  
 
 1.3.1.	User shall submit a new violation if following is violated: "There shall be parking slots for people with disabilities"  
 1.3.2.	User shall submit a new violation if following is violated: "Parking slots shall be 50 meters away from main entrance in maximum."  
 
-     1.4	Bus Station Problems
+     1.4.	Bus Station Problems
 
 User shall submit a new violation about bus station problems.  
 
@@ -49,14 +56,14 @@ User shall submit a new violation about bus station problems.
 1.4.3.	User shall submit a new violation if following is violated: "Bus stations shall have yellow dotted lines for people with visible disabilities."  
 1.4.4.	User shall submit a new violation if following is violated: "There shall be ramps for people with wheelchair." IETT buses have no ramps, they shall have ramps.  
 
-     1.5	Problems With Decorations On The Street
+     1.5.	Problems With Decorations On The Street
 
 User shall submit a new violation about problems with decorations on the street.  
 
 1.5.1.	User shall submit a new violation if following is violated: "Signboards on the streets shall have minimum heigth of 2.1 meters."  
 1.5.2	User shall submit a new violation if following is violated: "Pavements have 1.2 meters with in minimum without any decorations." In Hisarustu, pavements are below standards.  
 
-     1.6	Reachability Problems Of Buildings
+     1.6.	Reachability Problems Of Buildings
 
 User shall submit a new violation about reachability problems of buildings.  
 
@@ -64,7 +71,7 @@ User shall submit a new violation about reachability problems of buildings.
 1.6.2.	User shall submit a new violation if following is violated: "Entrance of the build shall have ramps and stairways."  
 1.6.3.	User shall submit a new violation if following is violated: "Safety rails shall be on both sides."  
 
-     1.7	Problems Of Elements Inside The Building
+     1.7.	Problems Of Elements Inside The Building
 
 User shall submit a new violation about problems of elements inside the building.  
 
@@ -88,9 +95,8 @@ User shall submit a new violation about color problems.
 
 1.9.1.	User shall submit a new violation if following is violated: "Color and Colour tone shall be seperable between entrance doors, ending points of stairs, health equipments."  
 
-     2. References
+###4. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
 
 
