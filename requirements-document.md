@@ -60,7 +60,7 @@ User shall submit a new violation about bus station problems.
 User shall submit a new violation about problems with decorations on the street.  
 
 1.5.1.	User shall submit a new violation if following is violated: "Signboards on the streets shall have minimum heigth of 2.1 meters."  
-1.5.2	User shall submit a new violation if following is violated: "Pavements have 1.2 meters with in minimum without any decorations." In Hisarustu, pavements are below standards.  
+1.5.2	User shall submit a new violation if following is violated: "Pavements have 1.2 meters width in minimum without any decorations." In Hisarustu, pavements are below standards.  
 
      1.6.	Reachability Problems Of Buildings
 
