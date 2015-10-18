@@ -116,6 +116,7 @@ User shall submit a new violation about color problems.
      2.3. Update A Violation
 
 2.3.1 Any user shall update a violation image and its description.  
+2.3.2 User who created the violation and administrator of application shall update all fields.
 
      2.4. Delete A Violation
 
