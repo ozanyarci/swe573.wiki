@@ -19,6 +19,8 @@ User shall submit a new basic violation if following standards are violated. Use
  
      1.1	Pavement Problems
 
+User shall submit a new violation about pavement problems.  
+
 1.1.1	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp) and 915mm width". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
 1.1.2	User shall submit a new violation if following is violated: "Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair."  
 1.1.3	User shall submit a new violation if following is violated : "Obstacles on the pavements shall be placed alongside the road."  
@@ -27,14 +29,20 @@ User shall submit a new basic violation if following standards are violated. Use
 
      1.2.	Architectural Problems
 
+User shall submit a new violation about architectural problems.  
+
 1.2.1.	User shall submit a new violation if following is violated : "Gaps on the road(for water) shall be standard(13mm)."  
      
      1.3	Problems With Car Parking
+
+User shall submit a new violation about problems with car parking.  
 
 1.3.1.	There shall be parking slots for people with disabilities  
 1.3.2.	Parking slots shall be 50 meters away from main entrance in maximum.  
 
      1.4	Bus Station Problems
+
+User shall submit a new violation about bus station problems.  
 
 1.4.1.	Entrance of the buses shall be low.  
 1.4.2.	There shall be an entrance that has enough width for people with wheelchair  
@@ -43,16 +51,22 @@ User shall submit a new basic violation if following standards are violated. Use
 
      1.5	Problems With Decorations On The Street
 
+User shall submit a new violation about problems with decorations on the street.  
+
 1.5.1.	Signboards on the streets shall have minimum heigth of 2.1 meters.  
 1.5.2	Pavements have 1.2 meters with in minimum without any decorations. In Hisarustu, pavements are below standards.  
 
      1.6	Reachability Problems Of Buildings
+
+User shall submit a new violation about reachability problems of buildings.  
 
 1.6.1.	Colors and signs shall lead to entrance  
 1.6.2.	Entrance of the build shall have ramps and stairways.  
 1.6.3.	Safety rails shall be on both sides.  
 
      1.7	Problems Of Elements Inside The Building
+
+User shall submit a new violation about problems of elements inside the building.  
 
 1.7.1.	Automatic doors shall be preferred for the buildings.  
 1.7.2.	To open the door 0 to 30 degrees, the person shall not push with power over 3kgs. For 30-60 degrees, it musnt be over 2kgs.  
@@ -63,16 +77,19 @@ User shall submit a new basic violation if following standards are violated. Use
 
      1.8.	Lightning Problems
 
+User shall submit a new violation about lightning problems.  
+
 1.8.1.	Ground and the walls of the building shall be pale, not bright. In Caglayan Courtroom, ground is bright, so it is a bad design. It shall be reconstucted with pale covering.  
 1.8.2.	Lightning shall be homogeneous.  
 
      1.9.	Color Problems
 
+User shall submit a new violation about color problems.  
+
 1.9.1.	Color and Colour tone shall be seperable between entrance doors, ending points of stairs, health equipments.  
 
      2. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
 
 
