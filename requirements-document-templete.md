@@ -28,7 +28,7 @@ User shall submit a new basic violation if following standards are violated. Use
 
 User shall submit a new violation about pavement problems.  
 
-1.1.1.	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp) and 915mm width". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
+1.1.1.	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp).After the ramp is no longer exist there shall be 915mm width area on the pavement in minimum". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
 1.1.2.	User shall submit a new violation if following is violated: "Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair."  
 1.1.3.	User shall submit a new violation if following is violated : "Obstacles on the pavements shall be placed alongside the road."  
 1.1.4.	The level differences on the pavements shall be submitted as new violation  
