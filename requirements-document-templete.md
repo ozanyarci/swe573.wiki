@@ -95,7 +95,8 @@ User shall submit a new violation about color problems.
 
 1.9.1.	User shall submit a new violation if following is violated: "Color and Colour tone shall be seperable between entrance doors, ending points of stairs, health equipments."  
 
-     2. User Requirements
+##2. User Requirements
+
      2.1. Login And Register
 
 2.1.1 User shall login before using the android or web application.  
@@ -123,7 +124,7 @@ User shall submit a new violation about color problems.
 
 2.5.1 User shall list all violations near his/her geolocation.  
 
-     3. System Requirements
+##3. System Requirements
 
 3.1. System shall support android(5.1.1) platform.  
 3.2. Application shall be implemented with java ee.  
@@ -131,7 +132,6 @@ User shall submit a new violation about color problems.
 
 ##4. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
 
 
