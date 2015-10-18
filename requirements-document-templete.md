@@ -21,13 +21,13 @@ User shall submit a new basic violation if following standards are violated. Use
 
 1.1.1	User shall submit a new violation if following is violated : "Ramps on the pavements shall have not sharp slope(over 1:12 is sharp) and 915mm width". Sharp slops in the boun campuses should be reconstructed with standards in the document[1]  
 1.1.2	User shall submit a new violation if following is violated: "Surface on the ramps shall be solid, durable and slipless. Pebblestones makes hard to move if the person is trying to move with a wheelchair."  
-1.1.3	Obstacles on the pavements shall be placed alongside the road.  
-1.1.4	Level differences on the surfaces shall be removed  
-1.1.5	Cars are parking on the pavements. It shall be avoided trafic regulations.  
+1.1.3	User shall submit a new violation if following is violated : "Obstacles on the pavements shall be placed alongside the road."  
+1.1.4	The level differences on the pavements shall be submitted as new violation  
+1.1.5	Cars shall not park on the pavements.If this is violated, it shall be submitted as a new violation.   
 
      1.2.	Architectural Problems
 
-1.2.1.	Gaps on the road(for water) shall be standard. There shall not be any gaps without manhole on the road.  
+1.2.1.	User shall submit a new violation if following is violated : "Gaps on the road(for water) shall be standard(13mm)."  
      
      1.3	Problems With Car Parking
 
@@ -72,7 +72,6 @@ User shall submit a new basic violation if following standards are violated. Use
 
      2. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
 
 
