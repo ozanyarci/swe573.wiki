@@ -95,6 +95,40 @@ User shall submit a new violation about color problems.
 
 1.9.1.	User shall submit a new violation if following is violated: "Color and Colour tone shall be seperable between entrance doors, ending points of stairs, health equipments."  
 
+     2. User Requirements
+     2.1. Login And Register
+
+2.1.1 User shall login before using the android or web application.  
+2.1.2 User can choose to login with facebook or twitter or register as a new user.  
+
+     2.2. Add A New Violation
+
+2.2.1 User shall add a new violation. After login page, user is directed to home page of the application. There is a button add a new violation. After this button is clicked there is a page which requires following information.(* are must, others are optional)  
+Violation type*  
+(If basic)Violated basic rule*  
+(If Other)Short violation header*  
+Geolocation*  
+Violation image  
+Description  
+
+     2.3. Update A Violation
+
+2.3.1 Any user shall update a violation image and its description.  
+
+     2.4. Delete A Violation
+
+2.4.1 User who created the violation and administrator of the application shall have the right of deleting the violation  
+
+     2.5. List Violations
+
+2.5.1 User shall list all violations near his/her geolocation.  
+
+     3. System Requirements
+
+3.1. System shall support android(5.1.1) platform.  
+3.2. Application shall be implemented with java ee.  
+3.3. Application environment shall use apache tomcat 7.0  
+
 ###4. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
 
