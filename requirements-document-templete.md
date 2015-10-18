@@ -1,7 +1,7 @@
 Requirements Of
 Detection Of Unsuitable Environments For People With Disabilities
 ## Table of Content
-1.Violations
+###1.Violations
 1.1	Pavement Problems
 2.1	Architectural Problems
 3.1	Problems With Car Parking
@@ -11,7 +11,7 @@ Detection Of Unsuitable Environments For People With Disabilities
 7.1	Problems Of Elements Inside The Building
 8.1	Lightning Problems
 9.1	Color Problems
-2.	References
+### 2.	References
 
 1.1	Pavement Problems
 
