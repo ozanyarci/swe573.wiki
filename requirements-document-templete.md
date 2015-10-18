@@ -3,14 +3,14 @@ Detection Of Unsuitable Environments For People With Disabilities
 ## Table of Content
 ###1.Violations
 ####1.1	Pavement Problems
-2.1	Architectural Problems
-3.1	Problems With Car Parking
-4.1	Bus Station Problems
-5.1	Problems With Decorations On The Street
-6.1	Reachability Problems Of Buildings
-7.1	Problems Of Elements Inside The Building
-8.1	Lightning Problems
-9.1	Color Problems
+####2.1	Architectural Problems
+####3.1	Problems With Car Parking
+####4.1	Bus Station Problems
+####5.1	Problems With Decorations On The Street
+####6.1	Reachability Problems Of Buildings
+####7.1	Problems Of Elements Inside The Building
+####8.1	Lightning Problems
+####9.1	Color Problems
 ### 2.	References
 
 1.1	Pavement Problems
