@@ -1,5 +1,4 @@
-Requirements Of
-Detection Of Unsuitable Environments For People With Disabilities
+     Requirements Of Detection Of Unsuitable Environments For People With Disabilities
 # Table of Content
      1. Basic Violations
      1.1.	Pavement Problems
@@ -132,7 +131,6 @@ User shall submit a new violation about color problems.
 
 ##4. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
 
 
