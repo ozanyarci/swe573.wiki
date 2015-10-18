@@ -127,10 +127,9 @@ User shall submit a new violation about color problems.
 
 3.1. System shall support android(5.1.1) platform.  
 3.2. Application shall be implemented with java ee.  
-3.3. Application environment shall use apache tomcat 7.0  
+3.3. System shall use apache tomcat 7.0  
 
 ##4. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
 
