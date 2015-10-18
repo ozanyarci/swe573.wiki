@@ -37,56 +37,56 @@ User shall submit a new violation about architectural problems.
 
 User shall submit a new violation about problems with car parking.  
 
-1.3.1.	There shall be parking slots for people with disabilities  
-1.3.2.	Parking slots shall be 50 meters away from main entrance in maximum.  
+1.3.1.	User shall submit a new violation if following is violated: "There shall be parking slots for people with disabilities"  
+1.3.2.	User shall submit a new violation if following is violated: "Parking slots shall be 50 meters away from main entrance in maximum."  
 
      1.4	Bus Station Problems
 
 User shall submit a new violation about bus station problems.  
 
-1.4.1.	Entrance of the buses shall be low.  
-1.4.2.	There shall be an entrance that has enough width for people with wheelchair  
-1.4.3.	Bus stations shall have yellow dotted lines for people with visible disabilities.  
-1.4.4.	There shall be ramps for people with wheelchair. IETT buses have no ramps, they shall have ramps.  
+1.4.1.	User shall submit a new violation if following is violated: "Entrance of the buses shall be 160mm- 180mm range".  
+1.4.2.	User shall submit a new violation if following is violated: "There shall be an entrance that has the minimum width of 749mm for people with wheelchair."  
+1.4.3.	User shall submit a new violation if following is violated: "Bus stations shall have yellow dotted lines for people with visible disabilities."  
+1.4.4.	User shall submit a new violation if following is violated: "There shall be ramps for people with wheelchair." IETT buses have no ramps, they shall have ramps.  
 
      1.5	Problems With Decorations On The Street
 
 User shall submit a new violation about problems with decorations on the street.  
 
-1.5.1.	Signboards on the streets shall have minimum heigth of 2.1 meters.  
-1.5.2	Pavements have 1.2 meters with in minimum without any decorations. In Hisarustu, pavements are below standards.  
+1.5.1.	User shall submit a new violation if following is violated: "Signboards on the streets shall have minimum heigth of 2.1 meters."  
+1.5.2	User shall submit a new violation if following is violated: "Pavements have 1.2 meters with in minimum without any decorations." In Hisarustu, pavements are below standards.  
 
      1.6	Reachability Problems Of Buildings
 
 User shall submit a new violation about reachability problems of buildings.  
 
-1.6.1.	Colors and signs shall lead to entrance  
-1.6.2.	Entrance of the build shall have ramps and stairways.  
-1.6.3.	Safety rails shall be on both sides.  
+1.6.1.	User shall submit a new violation if following is violated: "Colors and signs shall lead to entrance."  
+1.6.2.	User shall submit a new violation if following is violated: "Entrance of the build shall have ramps and stairways."  
+1.6.3.	User shall submit a new violation if following is violated: "Safety rails shall be on both sides."  
 
      1.7	Problems Of Elements Inside The Building
 
 User shall submit a new violation about problems of elements inside the building.  
 
-1.7.1.	Automatic doors shall be preferred for the buildings.  
-1.7.2.	To open the door 0 to 30 degrees, the person shall not push with power over 3kgs. For 30-60 degrees, it musnt be over 2kgs.  
-1.7.3.	Width of the door shall be 800mm in minimum.  
-1.7.4.	Doors with the knobs shall be avoided.  
-1.7.5.	Receptions and tables shall have 1500mm width in minimum, 760mm height in maximum.  
-1.7.6.	WC shall have handgrip near toilet seats  
+1.7.1.	User shall submit a new violation if following is violated: "Automatic doors shall be preferred for the buildings."  
+1.7.2.	User shall submit a new violation if following is violated: "To open the door 0 to 30 degrees, the person shall not push with power over 3kgs. For 30-60 degrees, it musnt be over 2kgs."  
+1.7.3.	User shall submit a new violation if following is violated: "Width of the door shall be 800mm in minimum."  
+1.7.4.	User shall submit a new violation if following is violated: "Doors with the knobs shall be avoided."  
+1.7.5.	User shall submit a new violation if following is violated: "Receptions and tables shall have 1500mm width in minimum, 760mm height in maximum."  
+1.7.6.	User shall submit a new violation if following is violated: "WC shall have handgrip near toilet seats."  
 
      1.8.	Lightning Problems
 
 User shall submit a new violation about lightning problems.  
 
-1.8.1.	Ground and the walls of the building shall be pale, not bright. In Caglayan Courtroom, ground is bright, so it is a bad design. It shall be reconstucted with pale covering.  
-1.8.2.	Lightning shall be homogeneous.  
+1.8.1.	User shall submit a new violation if following is violated: "Ground and the walls of the building shall be pale, not bright." In Caglayan Courtroom, ground is bright, so it is a bad design. It shall be reconstucted with pale covering.  
+1.8.2.	User shall submit a new violation if following is violated: "Lightning shall be homogeneous."  
 
      1.9.	Color Problems
 
 User shall submit a new violation about color problems.  
 
-1.9.1.	Color and Colour tone shall be seperable between entrance doors, ending points of stairs, health equipments.  
+1.9.1.	User shall submit a new violation if following is violated: "Color and Colour tone shall be seperable between entrance doors, ending points of stairs, health equipments."  
 
      2. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
