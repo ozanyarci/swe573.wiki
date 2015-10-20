@@ -125,6 +125,7 @@ User shall submit a new violation about color problems.
      2.5. List Violations
 
 2.5.1 User shall list all violations near his/her geolocation.  
+2.5.2 Administrator shall list all violations.  
 
 ##3. System Requirements
 
