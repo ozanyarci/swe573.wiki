@@ -116,6 +116,13 @@ User shall submit a new violation about color problems.
 * Violation image* 
 * Description 
 
+2.2.2 User shall add different parameters according to different page styles. These differences are as follows: 
+* Degree(If violation includes wrong degrees, this field must be shown)
+* Length(If violation includes length errors, this field must be shown)
+* Range(If violation includes range errors, this field must be shown)
+* Width(If violation includes width errors, this field must be shown)
+* Height(If violation includes height errors, this field must be shown)
+
      2.3. Update A Violation
 
 2.3.1 Any user shall update a violation image and its description.  
@@ -145,5 +152,4 @@ User shall submit a new violation about color problems.
 
 ##4. References
  [1] http://www.ozurlulervakfi.org.tr/docs/Ozurluler.Vakfi-Mimari.Erisilebilirlik.Kilavuzu.pdf
-
 
