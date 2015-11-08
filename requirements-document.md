@@ -11,11 +11,13 @@
      1.8.	Lightning Problems
      1.9.	Color Problems
      2. User Requirements
-     2.1. Login And Register
-     2.2. Add A New Violation
-     2.3. Update A Violation
-     2.4. Delete A Violation
-     2.5. List Violations
+     2.1.	Login And Register
+     2.2.	Add A New Violation
+     2.3.	Update A Violation
+     2.4.	Delete A Violation
+     2.5.	List Violations
+     2.6.	Tag A Violation
+     2.7.	Search A Violation
      3. System Requirements
      4.	References
 
@@ -109,6 +111,7 @@ User shall submit a new violation about color problems.
 * (If basic)Basic rule(Dropdown)*  
 * (If Other)Short violation header*   
 * (If Other)Violated rule*  
+* Tags* 
 * Geolocation*  
 * Violation image* 
 * Description 
@@ -125,6 +128,14 @@ User shall submit a new violation about color problems.
      2.5. List Violations
 
 2.5.1 User shall list all violations 
+
+     2.6. Tag A Violation
+
+2.6.1 User shall tag the violation in order to improve the expressiveness of the violation. 
+
+     2.7. Search A Violation
+
+2.7.1 User shall search a violation using tags of the violations.
 
 ##3. System Requirements
 
