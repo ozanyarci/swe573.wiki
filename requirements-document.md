@@ -107,11 +107,11 @@ User shall submit a new violation about color problems.
 * Violation degree(low, medium, high)*  
 * (If basic)Rule header(Dropdown)*  
 * (If basic)Basic rule(Dropdown)*  
-* (If Other)Short violation header(Text, 50 characters max)*   
-* (If Other)Violated rule(Text, 250 characters max)*  
+* (If Other)Short violation header*   
+* (If Other)Violated rule*  
 * Geolocation*  
 * Violation image* 
-* Description(Text, 500 characters max)  
+* Description 
 
      2.3. Update A Violation
 
