@@ -110,7 +110,7 @@ User shall submit a new violation about color problems.
 * (If Other)Short violation header(Text, 50 characters max)*   
 * (If Other)Violated rule(Text, 250 characters max)*  
 * Geolocation*  
-* Violation image 
+* Violation image* 
 * Description(Text, 500 characters max)  
 
      2.3. Update A Violation
@@ -120,12 +120,11 @@ User shall submit a new violation about color problems.
 
      2.4. Delete A Violation
 
-2.4.1 User who created the violation and administrator of the application shall have the right of deleting the violation  
+2.4.1 Administrator of the application shall have the right of deleting the violation  
 
      2.5. List Violations
 
-2.5.1 User shall list all violations near his/her geolocation.  
-2.5.2 Administrator shall list all violations.  
+2.5.1 User shall list all violations 
 
 ##3. System Requirements
 
